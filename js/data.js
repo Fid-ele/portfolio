@@ -43,7 +43,7 @@ const PORTFOLIO = {
       title: "Programming",
       items: [
         { name: "Python",          level: 70 },
-        { name: "C# / C++",         level: 65 },
+        { name: "C#, C++",         level: 65 },
         { name: "SQL & databases", level: 70 }
       ]
     }
