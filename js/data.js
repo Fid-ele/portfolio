@@ -34,7 +34,6 @@ const PORTFOLIO = {
       title: "Web",
       items: [
         { name: "HTML, htmx & CSS",  level: 90 },
-        { name: "React",  level: 60 },
         { name: "Responsive design", level: 85 },
         { name: "Django, DRF", level: 70 },
       
